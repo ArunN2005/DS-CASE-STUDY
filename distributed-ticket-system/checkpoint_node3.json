@@ -1,0 +1,11 @@
+{
+  "node_id": 3,
+  "timestamp": "2026-03-05T18:35:54Z",
+  "seats": {
+    "seat1": "available",
+    "seat2": "available",
+    "seat3": "available",
+    "seat4": "available",
+    "seat5": "available"
+  }
+}

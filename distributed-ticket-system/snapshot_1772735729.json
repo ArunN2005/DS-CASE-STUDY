@@ -1,0 +1,47 @@
+{
+  "snapshot_id": 1772735729297632700,
+  "leader": 3,
+  "timestamp": "2026-03-05T18:35:29Z",
+  "nodes": [
+    {
+      "node_id": 3,
+      "seats": {
+        "seat1": "available",
+        "seat2": "available",
+        "seat3": "available",
+        "seat4": "available",
+        "seat5": "available"
+      }
+    },
+    {
+      "node_id": 1,
+      "seats": {
+        "seat1": "available",
+        "seat2": "available",
+        "seat3": "available",
+        "seat4": "available",
+        "seat5": "available"
+      }
+    },
+    {
+      "node_id": 2,
+      "seats": {
+        "seat1": "available",
+        "seat2": "available",
+        "seat3": "available",
+        "seat4": "available",
+        "seat5": "available"
+      }
+    },
+    {
+      "node_id": 4,
+      "seats": {
+        "seat1": "available",
+        "seat2": "available",
+        "seat3": "available",
+        "seat4": "available",
+        "seat5": "available"
+      }
+    }
+  ]
+}
